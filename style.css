@@ -1,0 +1,54 @@
+body{
+    font-family: "Poppins", sans-serif;
+    font-size: 10px;
+    background-color:var(--background-color);
+}
+:root{
+    /* primary colors Navy blue */
+--primary-color: #001f3f ;
+/* accent color Neon Green */
+--accent-color:#39FF14;
+/* background-color Light Grey */
+--background-color:#F4F4F9;
+}
+.accent{
+    color:var(--primary-color);
+}
+nav{
+    display: flex;
+}
+nav ul{
+    display:flex;
+}
+ul li{
+    list-style: none;
+}
+ul li a{
+    margin: 5px;
+    text-decoration: none;
+    color:var(--accent-color);
+}
+.sera{
+    color: var(--accent-color);
+    text-decoration: none;
+}
+.btn{
+    color:var(--accent-color);
+    background-color: var(--background-color);
+}
+.btn:hover{
+    transition: 0.3s;
+    color:var(--primary-color);
+    background-color: var(--accent-color);
+}
+.quicker{
+    color: #39FF14;
+    text-align: center;
+}
+.quick{
+    background-color:var(--primary-color);
+    float: right;
+}
+aside ul li{
+margin: 4px;
+}
