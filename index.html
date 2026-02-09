@@ -8,18 +8,18 @@
     <link href="https://fonts.googleapis.com/css2?family=Fontdiner+Swanky&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 </head>
 <body>
-<h1 class="accent center">Internship Development Log- Farhan Khan</h1>
-<header>
-<nav id="navbar">
-        <div id="logo">
-            <img src="images logo/5b16b563-5bd7-417b-a004-2eb7ecaacd6c.png" alt="some error">
-        </div>
-        <ul>
-            <li class="primary"><a href="Home.html">Home</a></li>
-            <li class="primary"><a href="Services.html">Services</a></li>
-            <li class="primary"><a href="contact.html">Contact Us</a></li>
-            <li class="primary"><a href="About us.html">About Us</a></li>
-        </ul>
+    <header>
+        <nav id="navbar">
+            <div id="logo">
+                <img src="images logo/5b16b563-5bd7-417b-a004-2eb7ecaacd6c.png" alt="some error">
+            </div>
+            <ul>
+                <li class="primary"><a href="Home.html">Home</a></li>
+                <li class="primary"><a href="Services.html">Services</a></li>
+                <li class="primary"><a href="contact.html">Contact Us</a></li>
+                <li class="primary"><a href="About us.html">About Us</a></li>
+            </ul>
+            <h3>Internship Development Log- Farhan Khan</h3>
     </nav>
 </header>
 <!-- navbar end........ -->
@@ -29,19 +29,15 @@
     <article>
         <h2 class="primary">Latest informations</h2>
         <p class="primary">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda fuga aliquid, velit unde blanditiis temporibus recusandae, hic possimus, est perferendis quo eos ipsam voluptatibus soluta. Iusto aspernatur error perspiciatis exercitationem.</p>
+               <button class="btn">Join now</button>
+        <button class="btn  ">Learn more</button>
     </article>
 </main>
 <!-- main ends.......... -->
-    <section id="hero">
-        <h1 class="primary-m">Hero Section</h1>
-        <p">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam quaerat beatae magnam, aut quas pariatur quod repellendus neque maiores. Eos nisi cum aut labore doloribus iusto sit consequatur eum quaerat.</p>
-        <button class="btn">join now</button>
-        <button class="btn  ">Learn more</button>
-    </section>
     <!-- hero section finished -->
-    <section class="Services">
-        <h2 class="center">Our Services</h2>
-        <div class="services">
+    <section class="container">
+        <h1 class="service-block">Our Services</h1>
+        <div id="services">
             <article class="card1">
                 Card-1 😯
                 <h3 class="primary">web development courses</h3>
@@ -63,33 +59,35 @@
         </div>
     </section>
     <!-- services section ended -->
-    <!-- <aside  class="quick">
-        <h3 class="accent quicker">Quick Facts</h3>
-        <ul>
-            <li><a class="qa" href="">www.facebook.com ⓕ</a></li>
-            <li><a class="qa" href="">Email:www.webpage.com 🌐</a></li>
-        </ul> -->
-
-    </aside>
+    <!-- aside section ended -->
     <section id="Contact">
+        <aside  id="quick">
+                <h3 class="accent quicker">Quick Facts</h3>
+                <ul>
+                    <li><a class="qa" href="">www.facebook.com ⓕ</a></li>
+                    <li><a class="qa" href="">Email:www.webpage.com 🌐</a></li>
+                </ul>
+    </aside>
             <h2 class="center">Contact Us</h2>
             <h3 class="center">Please fill the form to confirm your Registration</h3>
             <form class="forms" action="post">
-                <div>
+                <div class="mgform">
                     <label for="text">Name</label>
                     <input id="text" type="text" placeholder="Enter your name">
                 </div>
-                <div>
+                <div class="mgform">
                     <label for="email">Email</label>
                     <input id="email" type="email" placeholder="Enter Your email id">
                 </div>
-                <label for="Service type">Service type</label>
-                <select name="Service type" id="Service type">
-                    <option value="web development">web development</option>
-                    <option value="Content Writing">Content Writing</option>
-                    <option value="Fitness Zone">Fitness Zone</option>
-                </select>
-                <div>
+                <div class="mgform">
+                    <label for="Service type">Service type</label>
+                    <select name="Service type" id="Service type">
+                        <option value="web development">web development</option>
+                        <option value="Content Writing">Content Writing</option>
+                        <option value="Fitness Zone">Fitness Zone</option>
+                    </select>
+                </div>
+                <div class="mgform">
                     <label for="text area">Enter Details</label>
                     <textarea name="Enter Details" id="text area" placeholder="write....."></textarea>
                 </div>  
@@ -97,6 +95,10 @@
                     <input class="btn" type="button" value="Submit">
                 </div>
             </form>
-    </section>
-</body>
+        </section>
+        <!-- form completed and contact section ended -->
+            <footer class="f-class">
+                all rights reserved farhan khan
+            </footer>
+    </body>
 </html>
