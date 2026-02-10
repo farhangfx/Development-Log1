@@ -14,60 +14,71 @@
                 <img src="images logo/5b16b563-5bd7-417b-a004-2eb7ecaacd6c.png" alt="some error">
             </div>
             <ul>
-                <li class="primary"><a href="Home.html">Home</a></li>
-                <li class="primary"><a href="Services.html">Services</a></li>
-                <li class="primary"><a href="contact.html">Contact Us</a></li>
-                <li class="primary"><a href="About us.html">About Us</a></li>
+                <li class="items"><a href="Home.html">Home</a></li>
+                <li class="items"><a href="Services.html">Services</a></li>
+                <li class="items"><a href="contact.html">Contact Us</a></li>
+                <li class="items"><a href="About us.html">About Us</a></li>
+                <button class="btn">Join now</button>
+                <button id="togglebutton">Darkmode</button>
+                <script>
+                    let btn = document.getElementById('togglebutton');
+                    btn.onclick = () => {
+                        document.body.classList.toggle('darkMode');
+                    }
+                </script>
             </ul>
-            <h3>Internship Development Log- Farhan Khan</h3>
-    </nav>
+            
+            <!-- <div>
+                <h3 class="items1">Internship Development Log- Farhan Khan</h3>
+            </div> -->
+        </nav>
 </header>
 <!-- navbar end........ -->
+ <!-- hero section started -->
 <main id="mainsection">
-    <h2 class="primary-m">Welcome to My Web Page</h2>
-    <p class="primary">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Autem laborum totam dolore alias tempore fuga nemo? Quod nisi eos molestias!</p>
     <article>
-        <h2 class="primary">Latest informations</h2>
-        <p class="primary">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda fuga aliquid, velit unde blanditiis temporibus recusandae, hic possimus, est perferendis quo eos ipsam voluptatibus soluta. Iusto aspernatur error perspiciatis exercitationem.</p>
-               <button class="btn">Join now</button>
-        <button class="btn  ">Learn more</button>
-    </article>
+        <h2 class="primary-m">Welcome to My Web Page</h2>
+    <p class="primary">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Autem laborum totam dolore alias tempore fuga nemo? Quod nisi eos molestias!</p>
+    <h2 class="primary-m">Latest informations</h2>
+    <p class="primary">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda fuga aliquid, velit unde blanditiis temporibus recusandae, hic possimus, est perferendis quo eos ipsam voluptatibus soluta. Iusto aspernatur error perspiciatis exercitationem.</p>
+</article>
 </main>
-<!-- main ends.......... -->
-    <!-- hero section finished -->
+<!-- main ends.......... --><!-- hero section finished -->
     <section class="container">
-        <h1 class="service-block">Our Services</h1>
-        <div id="services">
+        <div>
+            <h1 class="service-block">Our Services</h1>
+        </div>
+        <div class="services">
             <article class="card1">
                 Card-1 😯
-                <h3 class="primary">web development courses</h3>
+                <h3 class="primary">WEB DEVELOPMENT</h3>
                 <p class="center-p">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Expedita necessitatibus nihil sapiente blanditiis laboriosam vitae deserunt rem? Commodi error ut maiores modi esse doloribus quisquam? Nisi, at rem. Excepturi, repudiandae. Numquam nam quasi quia quam explicabo, hic atque? Vitae itaque ullam dignissimos voluptas. Repudiandae laudantium harum numquam, culpa minima quaerat.</p>
                 <a class="sera" href="">Learn more</a>
             </article> 
             <article class="card2">
                 Card-2 ✍️
-                <h3 class="primary">Content Writing</h3>
+                <h3 class="primary">CONTENT WRITING</h3>
                 <p class="center-p">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Expedita necessitatibus nihil sapiente blanditiis laboriosam vitae deserunt rem? Commodi error ut maiores modi esse doloribus quisquam? Nisi, at rem. Excepturi, repudiandae. Numquam nam quasi quia quam explicabo, hic atque? Vitae itaque ullam dignissimos voluptas. Repudiandae laudantium harum numquam, culpa minima quaerat.</p>
                 <a class="sera" href="">Learn more</a>
             </article> 
             <article class="card3">
                 Card-3 🏋️‍♀️
-                <h3 class="primary">Fitness Zone</h3>
+                <h3 class="primary">FITNESS ZONE</h3>
                 <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Expedita necessitatibus nihil sapiente blanditiis laboriosam vitae deserunt rem? Commodi error ut maiores modi esse doloribus quisquam? Nisi, at rem. Excepturi, repudiandae. Numquam nam quasi quia quam explicabo, hic atque? Vitae itaque ullam dignissimos voluptas. Repudiandae laudantium harum numquam, culpa minima quaerat.</p>
                 <a class="sera" href="">Learn more</a>
             </article> 
         </div>
     </section>
-    <!-- services section ended -->
-    <!-- aside section ended -->
-    <section id="Contact">
-        <aside  id="quick">
-                <h3 class="accent quicker">Quick Facts</h3>
-                <ul>
-                    <li><a class="qa" href="">www.facebook.com ⓕ</a></li>
-                    <li><a class="qa" href="">Email:www.webpage.com 🌐</a></li>
-                </ul>
-    </aside>
+        <!-- services section ended -->
+        <!-- <aside  id="quick">
+            <h2 class="accent quicker">Quick Facts</h2>
+            <ul>
+                <li><a class="qa" href="">www.facebook.com ⓕ</a></li>
+                <li><a class="qa" href="">Email:www.webpage.com 🌐</a></li>
+            </ul>
+        </aside> -->
+        <!-- aside section ended -->
+        <section id="Contact">
             <h2 class="center">Contact Us</h2>
             <h3 class="center">Please fill the form to confirm your Registration</h3>
             <form class="forms" action="post">
@@ -97,8 +108,15 @@
             </form>
         </section>
         <!-- form completed and contact section ended -->
-            <footer class="f-class">
+        <footer class="f-class">
+            <article class="a">
                 all rights reserved farhan khan
-            </footer>
+            </article>
+            <article class="b">
+                <a href="">facebook</a>
+                <a href="">twitter</a>
+                <a href="">youtube</a>
+            </article>
+        </footer>
     </body>
-</html>
+    </html>
